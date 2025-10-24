@@ -1,0 +1,1 @@
+/usr/lib/ccache/c++  -Wall -Wextra CMakeFiles/class_template_basics.dir/examples/basic_examples/class_template_basics.cpp.o -o bin/class_template_basics
